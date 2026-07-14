@@ -1,6 +1,6 @@
 ## Gnxtace Assesment
 
-Candidate Bug Report (Google Docs) :`https://docs.google.com/document/d/1I_3IS_WJ9YXkv1EibAzTcNaCFM_JiQjePFF69A3ZM_w/edit?usp=sharing`
+Candidate Bug Report (Google Docs):`https://docs.google.com/document/d/1I_3IS_WJ9YXkv1EibAzTcNaCFM_JiQjePFF69A3ZM_w/edit?usp=sharing`
 
 This repository contains both the frontend (React/Vite) and the backend (Node.js/Express) for the IMDB Clone application.
 
